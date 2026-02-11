@@ -493,7 +493,7 @@ Please provide personalized insights and recommendations based on these results.
         <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
           <Link href="/focus-areas">
             <Button className="bg-[#7FB069] hover:bg-[#6FA055] text-white px-8 py-3">
-              Set Your Focus Areas
+              Set Your Intention Focus Areas
               <Target className="ml-2 h-5 w-5" />
             </Button>
           </Link>
